@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>공동체 법전 — 심심해서 AI랑 만들어본 가상의 국가 법전</title>
+<meta name="description" content="심심해서 AI랑 만들어본 가상의 국가 법전입니다.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menuBtn" class="icon-btn" aria-label="목차 열기" aria-expanded="false">☰</button>
+  <a href="#/" class="brand">공동체 법전</a>
+  <form id="searchForm" class="search" role="search">
+    <input id="searchInput" type="search" placeholder="조문 검색 (예: 제10조, 마나망, 민법 제42조)" autocomplete="off" aria-label="조문 검색">
+    <button type="submit">검색</button>
+  </form>
+</header>
+<div class="layout">
+  <nav id="sidebar" class="sidebar" aria-label="법전 목차"></nav>
+  <div id="backdrop" class="backdrop" hidden></div>
+  <main id="main" class="main" tabindex="-1"></main>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
